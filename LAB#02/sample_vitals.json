@@ -1,0 +1,1 @@
+[{"patient_id": 1, "name": "Ayesha", "vitals": {"bp": "120/80", "heart_rate": 72}}, {"patient_id": 2, "name": "Bilal", "vitals": {"bp": "130/85", "heart_rate": 80}}, {"patient_id": 3, "name": "Sara", "vitals": {"bp": "118/76", "heart_rate": 69}}]
